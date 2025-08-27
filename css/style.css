@@ -1,0 +1,108 @@
+
+
+
+  #fundo {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1; 
+    }
+
+
+.apresentacao{
+    
+    opacity: 0.9;
+    background-color: rgb(226, 174, 78);
+    border: 5px solid rgb(245, 195, 59);
+    border-top: 5px;
+    border-left: 5px;
+    border-style: groove;
+    padding: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+    box-shadow: 5px 5px 10px black;
+   
+}
+
+
+
+.estilo{
+
+     opacity: 0.9;
+    background-color: rgb(226, 174, 78);
+    border: 5px solid rgb(245, 195, 59);
+    border-top: 5px;
+    border-left: 5px;
+    border-style: groove;
+    padding: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+    box-shadow: 5px 5px 10px black;
+    
+}
+
+.estiloJogo{
+
+     opacity: 0.9;
+    background-color: rgb(78, 209, 226);
+    border: 5px solid rgb(59, 161, 245);
+    border-top: 5px;
+    border-left: 5px;
+    border-style: groove;
+    padding: 10px;
+    margin-top: 20px;
+    box-shadow: 5px 5px 10px black;
+}
+.estiloCorrer{
+
+     opacity: 0.8;
+    background-color: rgb(161, 237, 247);
+    border: 5px solid rgb(59, 161, 245);
+    border-top: 5px;
+    border-left: 5px;
+    border-style: groove;
+    padding: 10px;
+    margin-top: 20px;
+    box-shadow: 5px 5px 10px black;
+}
+.estiloBike{
+
+     opacity: 0.8;
+    background-color: rgb(213, 161, 247);
+    border: 5px solid rgb(59, 161, 245);
+    border-top: 5px;
+    border-left: 5px;
+    border-style: groove;
+    padding: 10px;
+    margin-top: 20px;
+    box-shadow: 5px 5px 10px black;
+    
+}
+
+.estiloLivro{
+
+     opacity: 0.8;
+    background-color: rgb(204, 203, 205);
+    border: 5px solid rgb(101, 103, 104);
+    border-top: 5px;
+    border-left: 5px;
+    border-style: groove;
+    padding: 10px;
+    margin-top: 20px;
+    box-shadow: 5px 5px 10px black;
+    
+}
+
+
+.video{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+
+  
+    
+
+
